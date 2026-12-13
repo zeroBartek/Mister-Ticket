@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "B4TAEbGshoQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\MisterTicket.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\8.0.20\\microsoft.aspnetcore.connections.abstractions.8.0.20.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\8.0.20\\microsoft.aspnetcore.signalr.common.8.0.20.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.extensions.features\\8.0.20\\microsoft.extensions.features.8.0.20.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\fkbaz\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

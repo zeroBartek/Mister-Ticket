@@ -1,0 +1,932 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.api\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\reservationdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\reservationdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Events.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\migrations\\20260831130746_addeventisactive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\migrations\\20260831130746_addeventisactive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\eventdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\eventdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\eventseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\eventseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\ieventdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\ieventdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\ieventseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\ieventseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\placedatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\placedatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\iplacedatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\iplacedatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\seatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\seatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\services\\qrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\services\\qrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\iseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\iseatdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\iuserdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\iuserdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\ireservationdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\ireservationdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\iqrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\iqrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F46A4-0375-4C0F-A67A-9683F96BB456}|MisterTicket.Application\\MisterTicket.Application.csproj|solutionrelative:misterticket.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\datarequest\\userdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\datarequest\\userdatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.api\\hubs\\seathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\hubs\\seathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\placedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\placedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\dto\\zonedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\dto\\zonedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\enums\\reservationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\enums\\reservationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\enums\\seatstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\enums\\seatstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\eventseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\eventseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.domain\\models\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A32DCD9-CC97-4291-B157-721F91D38AA4}|MisterTicket.Domain\\MisterTicket.Domain.csproj|solutionrelative:misterticket.domain\\models\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1065D45-1A59-43FE-9CA4-BDFA2DE977AD}|MisterTicket.IoC\\MisterTicket.IoC.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1065D45-1A59-43FE-9CA4-BDFA2DE977AD}|MisterTicket.IoC\\MisterTicket.IoC.csproj|solutionrelative:misterticket.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Places.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Zones.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\misterticket.api\\configurations\\dependencyinjectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611A9786-B467-4654-B532-6FB7627896B8}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\configurations\\dependencyinjectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\migrations\\20260819152500_addreservationeventseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\migrations\\20260819152500_addreservationeventseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\migrations\\20260826134227_addeventseatsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\migrations\\20260826134227_addeventseatsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|c:\\users\\fkbaz\\source\\repos\\misterticket\\infrastucture\\migrations\\20260827120156_updatezonesandeventseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9666AEB0-8EF8-4D53-8915-4FB17984417A}|Infrastucture\\Infrastructure.csproj|solutionrelative:infrastucture\\migrations\\20260827120156_updatezonesandeventseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.Events.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Events.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Events.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-31T13:13:02.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260831130746_AddEventIsActive.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260831130746_AddEventIsActive.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Migrations\\20260831130746_AddEventIsActive.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260831130746_AddEventIsActive.cs",
+              "RelativeToolTip": "Infrastucture\\Migrations\\20260831130746_AddEventIsActive.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:07:46.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAiwG8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:02:31.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\BookingService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Services\\BookingService.cs",
+              "ViewState": "AgIAAMIBAAAAAAAAAAAnwN4BAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:36:23.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\EventDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\EventDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\EventDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\EventDataRequest.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAmwFUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:45:20.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservationDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\ReservationDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\ReservationDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\ReservationDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\ReservationDataRequest.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:42:53.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IBookingService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IBookingService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IBookingService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IBookingService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:00:50.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEventSeatDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IEventSeatDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IEventSeatDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IEventSeatDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IEventSeatDataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:46:58.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEventDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IEventDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IEventDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IEventDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IEventDataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:46:57.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventSeatDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\EventSeatDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\EventSeatDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\EventSeatDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\EventSeatDataRequest.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:47:48.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlaceDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\PlaceDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\PlaceDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\PlaceDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\PlaceDataRequest.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAewCwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:05:41.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Event.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:19:08.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAewJYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:05:37.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:07:11.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPlaceDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IPlaceDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IPlaceDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IPlaceDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IPlaceDataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:50:19.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SeatDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\SeatDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\SeatDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\SeatDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\SeatDataRequest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:43:49.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QRCodeService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\QRCodeService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Services\\QRCodeService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\QRCodeService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Services\\QRCodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:23:04.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\UserDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\UserDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:39:55.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ChangePasswordDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T12:40:43.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashboardDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\DashboardDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\DashboardDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\DashboardDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\DashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T12:09:43.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservationDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ReservationDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\ReservationDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ReservationDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\ReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:41:35.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ISeatDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\ISeatDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\ISeatDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\ISeatDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\ISeatDataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:05:54.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Services\\PdfService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Services\\PdfService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Services\\PdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:35:35.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUserDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IUserDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IUserDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IUserDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IUserDataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:20:33.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IReservationDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IReservationDataRequest.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IReservationDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IReservationDataRequest.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IReservationDataRequest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:42:34.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IQRCodeService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IQRCodeService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IQRCodeService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IQRCodeService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IQRCodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:22:47.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IPdfService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IPdfService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IPdfService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IPdfService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IPdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:35:21.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "MisterTicket.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:09:03.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserDataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\UserDataRequest.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\DataRequest\\UserDataRequest.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\DataRequest\\UserDataRequest.cs",
+              "RelativeToolTip": "Infrastucture\\DataRequest\\UserDataRequest.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:43:55.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SeatHub.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Hubs\\SeatHub.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Hubs\\SeatHub.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Hubs\\SeatHub.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Hubs\\SeatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T12:45:53.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastucture\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:39:16.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EventDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\EventDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\EventDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\EventDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\EventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:01:33.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PlaceDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\PlaceDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\PlaceDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\PlaceDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\PlaceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:18:45.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RefreshTokenRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\RefreshTokenRequestDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\RefreshTokenRequestDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\RefreshTokenRequestDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\RefreshTokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:18:42.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\TokenResponseDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:18:36.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ZoneDto.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ZoneDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Dto\\ZoneDto.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Dto\\ZoneDto.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Dto\\ZoneDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T13:06:51.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:00:51.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ReservationStatus.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\ReservationStatus.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Enums\\ReservationStatus.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\ReservationStatus.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Enums\\ReservationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:32:56.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SeatStatus.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\SeatStatus.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Enums\\SeatStatus.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\SeatStatus.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Enums\\SeatStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:31:56.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:01:40.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EventSeat.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\EventSeat.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\EventSeat.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\EventSeat.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\EventSeat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:41:04.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Payment.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Payment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADgvwcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:00:48.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Place.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Place.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Place.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Place.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Place.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:53:33.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Reservation.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:40:31.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Seat.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Seat.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:19:27.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\User.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:19:32.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Zone.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Zone.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Domain\\Models\\Zone.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Domain\\Models\\Zone.cs",
+              "RelativeToolTip": "MisterTicket.Domain\\Models\\Zone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:55:46.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.IoC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "MisterTicket.IoC\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.IoC\\DependencyContainer.cs",
+              "RelativeToolTip": "MisterTicket.IoC\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:46:29.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Program.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAMwGYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:38:19.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20260827120156_UpdateZonesAndEventSeats.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260827120156_UpdateZonesAndEventSeats.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Migrations\\20260827120156_UpdateZonesAndEventSeats.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260827120156_UpdateZonesAndEventSeats.cs",
+              "RelativeToolTip": "Infrastucture\\Migrations\\20260827120156_UpdateZonesAndEventSeats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T12:01:56.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260826134227_AddEventSeatSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260826134227_AddEventSeatSnapshot.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Migrations\\20260826134227_AddEventSeatSnapshot.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260826134227_AddEventSeatSnapshot.cs",
+              "RelativeToolTip": "Infrastucture\\Migrations\\20260826134227_AddEventSeatSnapshot.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T13:42:27.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "dbo.Places.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Places.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Places.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-26T13:31:41.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "dbo.Zones.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Zones.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Zones.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-26T13:31:34.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MisterTicketDb/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-26T12:38:32.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "DependencyInjectionConfig.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Configurations\\DependencyInjectionConfig.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Configurations\\DependencyInjectionConfig.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\MisterTicket.Api\\Configurations\\DependencyInjectionConfig.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Configurations\\DependencyInjectionConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:07:01.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260819152500_AddReservationEventSeats.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260819152500_AddReservationEventSeats.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Migrations\\20260819152500_AddReservationEventSeats.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260819152500_AddReservationEventSeats.cs",
+              "RelativeToolTip": "Infrastucture\\Migrations\\20260819152500_AddReservationEventSeats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:25:00.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260819152303_AddReservationEventSeats.cs",
+              "DocumentMoniker": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs",
+              "RelativeDocumentMoniker": "Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs",
+              "ToolTip": "C:\\Users\\fkbaz\\source\\repos\\MisterTicket\\Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs",
+              "RelativeToolTip": "Infrastucture\\Migrations\\20260819152303_AddReservationEventSeats.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:23:03.37Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

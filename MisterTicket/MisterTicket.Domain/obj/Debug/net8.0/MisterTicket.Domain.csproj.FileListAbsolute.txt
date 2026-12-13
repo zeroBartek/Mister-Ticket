@@ -1,0 +1,12 @@
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\bin\Debug\net8.0\MisterTicket.Domain.deps.json
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\bin\Debug\net8.0\MisterTicket.Domain.dll
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\bin\Debug\net8.0\MisterTicket.Domain.pdb
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.AssemblyInfoInputs.cache
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.AssemblyInfo.cs
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.csproj.CoreCompileInputs.cache
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.dll
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\refint\MisterTicket.Domain.dll
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.pdb
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\ref\MisterTicket.Domain.dll
+C:\Users\fkbaz\source\repos\MisterTicket\MisterTicket.Domain\obj\Debug\net8.0\MisterTicket.Domain.csproj.AssemblyReference.cache
